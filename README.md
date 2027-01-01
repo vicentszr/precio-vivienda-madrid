@@ -21,13 +21,16 @@ Una persona que quiere comprar una vivienda en Madrid capital necesita saber si 
 ## Contenido del repositorio
 
 - `analisis_vivienda.ipynb`: cuaderno con todo el análisis de la Entrega 1 (carga, EDA, problemas de los datos y respuestas a las tres preguntas).
+- `entrega2_modelos.ipynb`: cuaderno de la Entrega 2 (regresión lineal, regresión logística, conglomerados y prueba final).
+- `informe/Informe_completo_FCD_SanchezReza.pdf`: informe completo del proyecto.
 - `data/`: datos originales.
-- `figuras/`: gráficos generados por el cuaderno.
+- `figuras/`: gráficos generados por los cuadernos.
+- `requirements.txt`: bibliotecas necesarias.
 
 ## Cómo ejecutarlo
 
-1. Instalar las dependencias: `pip install pandas matplotlib seaborn jupyter`.
-2. Abrir `analisis_vivienda.ipynb` (por ejemplo, en Visual Studio Code).
+1. Instalar las dependencias: `pip install -r requirements.txt`.
+2. Abrir `analisis_vivienda.ipynb` o `entrega2_modelos.ipynb` (por ejemplo, en Visual Studio Code).
 3. Ejecutar todas las celdas de arriba abajo (Restart & Run All). Las figuras se guardan en `figuras/`.
 
 ## Resultados principales (Entrega 1)
@@ -36,13 +39,21 @@ Una persona que quiere comprar una vivienda en Madrid capital necesita saber si 
 - **Pregunta 2:** en viviendas de 75 a 100 m², la mediana es de 7.862 €/m² en los distritos céntricos y de 2.654 €/m² en los periféricos (un 196,2 % más).
 - **Pregunta 3:** los bajos son más baratos por m² que las plantas altas, con un -17,1 % en menos de 75 m² y un -46,9 % en más de 100 m²; el tramo de 75 a 100 m² es el menos concluyente.
 
+## Resultados principales (Entrega 2)
+
+Medidos una sola vez con 315 anuncios reservados, que no intervinieron en la elección de los modelos.
+
+- **Regresión (precio/m²):** error medio de 1.250 €/m², frente a 1.352 de usar la mediana del distrito. R² de 0,51.
+- **Regresión logística (¿está caro para su distrito?):** 64 % de aciertos y AUC de 0,67. Distingue algo, pero poco.
+- **Conglomerados:** cuatro segmentos de vivienda según superficie, precio/m² y baños (k-means).
+
 ## Tecnología
 
-Python, pandas, matplotlib, seaborn y Jupyter Notebook (Visual Studio Code).
+Python, pandas, matplotlib, seaborn, statsmodels, scikit-learn y Jupyter Notebook (Visual Studio Code).
 
 ## Estado
 
-Entrega 1 completada (27 de noviembre de 2026). Entrega 2: 15 de enero de 2027.
+Entrega 1 (noviembre de 2026) y Entrega 2 (enero de 2027) completadas.
 
 ## Autor
 
